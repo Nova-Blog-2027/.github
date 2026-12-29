@@ -10,7 +10,7 @@
 Nova Blog 2027 - blogging, SEO and content creation tools - 2027 edition.
 
 ## Repositories
-- [Nova-WordPress-2027](https://github.com/Nova-Blog-2027/Nova-WordPress-2027)
+- [Nova-Ghost-Pro-2027](https://github.com/Nova-Blog-2027/Nova-Ghost-Pro-2027)
 - [Nova-Elementor-Pro-2027](https://github.com/Nova-Blog-2027/Nova-Elementor-Pro-2027)
 
 ## Contacts
