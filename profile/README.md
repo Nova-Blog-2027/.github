@@ -27,7 +27,7 @@ Every project is designed for clarity, speed and a smooth macOS 13-26 experience
 ---
 
 ## What We Share
-- WordPress 2027 - top blog pick for 2027
+- Ghost Pro 2027 - top blog pick for 2027
 - Elementor Pro 2027 - top blog pick for 2027
 - 2027 edition setup guides and quick-start notes
 - Collections for Apple Silicon and Intel Macs
@@ -35,7 +35,7 @@ Every project is designed for clarity, speed and a smooth macOS 13-26 experience
 ---
 
 <div align="center">
-  <a href="https://github.com/Nova-Blog-2027/Nova-WordPress-2027" target="_blank">
+  <a href="https://github.com/Nova-Blog-2027/Nova-Ghost-Pro-2027" target="_blank">
     <img src="https://img.shields.io/badge/Explore%20Repositories-0EA5E9?style=for-the-badge&logo=github&logoColor=white"
          width="300" alt="Explore Repositories" style="border-radius:40px;" />
   </a>
